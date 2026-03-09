@@ -1,4 +1,4 @@
-# Project Name
+# Rag Chat explorer
 
 Full-stack AI application with a React frontend and Next.js backend.
 The application uses a vector database to store and retrieve semantic data and integrates with an AI API to generate intelligent responses.
